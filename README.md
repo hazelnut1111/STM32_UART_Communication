@@ -68,12 +68,11 @@ USART1 is configured in asynchronous mode using STM32CubeMX.
 
 The UART communication uses the standard 8N1 frame format.
 
-![USART1 Configuration](docs/images/usart1_configuration.png
-)
+![USART1 Configuration](docs/images/usart1_configuration.png)
 
 *Figure 1. USART1 configuration and pin assignment in STM32CubeMX.*
 
-![UART TX Hardware Setup](docs/images/uart_tx_hardware.png)
+<img src="docs/images/uart_tx_hardware.png" width="400" alt="UART TX Hardware Setup">
 
 *Figure 2. Hardware setup for UART transmission using STM32, ST-Link V2, and CH340 USB-to-TTL adapter.*
 
@@ -263,14 +262,17 @@ each transmission.
 The onboard LED (PC13) toggles approximately once per second,
 indicating that the main loop is running.
 
-<!-- Add LED demo video link here -->
+https://github.com/user-attachments/assets/13fdd55f-8d4b-487c-ba82-90c774a74865
+
 
 **Video 2. UART Transmission Test**
 
 The serial terminal (screen) on my Mac receives the
 "Hello UART!" message approximately once per second.
 
-<!-- Add UART demo video link here -->
+https://github.com/user-attachments/assets/14d25c4b-2ef2-4b2e-9f52-faf54978e860
+
+
 
 To close the serial connection, I used the following commands:
 

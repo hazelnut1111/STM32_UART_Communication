@@ -197,6 +197,12 @@ screen /dev/cu.usbserial-2110 115200
 
 The following video demonstrates UART reception, echo, and LED toggling.
 
+
+
+https://github.com/user-attachments/assets/e6d133dd-1097-4a3f-a0e4-b82a907d3c7a
+
+
+
 ### 2.8 Troubleshooting
 
 #### 2.8.1 Unexpected Characters at Startup

@@ -17,5 +17,5 @@ This repository documents my STM32 UART communication projects using polling and
 |------|---------|--------|
 | 1 | [UART Transmission (Polling Mode)](Part1_TX_Polling/) | Completed |
 | 2 | [UART Reception and Echo (Polling Mode)](Part2_RX_Echo_Polling/) | Completed |
-| 3 | UART Communication (Interrupt Mode) | Planned |
+| 3 | [UART Reception and Echo (Interrupt Mode)](Part3_RX_Echo_Interrupt/) | Completed |
 | 4 | UART Command-Based LED Control | Planned |

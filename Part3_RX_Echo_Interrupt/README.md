@@ -43,6 +43,7 @@ Unlike Part 2, UART communication is handled by interrupts instead of polling in
 | GND   | GND |
 
 The wiring is the same as in Part 2.
+
 <img src="docs/images/HW_setup.png" width="500">
 
 *Figure 1. Hardware setup.*
@@ -231,6 +232,12 @@ are the same as in Part 2.
 *Figure 3. Successful UART echo in interrupt mode.*
 
 #### Demo Video
+
+
+
+https://github.com/user-attachments/assets/622d0cb5-e135-45e8-9f02-52d266393350
+
+
 
 ### 3.10 Troubleshooting
 
